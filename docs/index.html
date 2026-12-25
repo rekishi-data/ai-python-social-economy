@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIで動かすPython ― 社会経済問題の分析｜サポートページ</title>
+<style>
+body{margin:0;font-family:"Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif;color:#1d2733;background:#fff;line-height:1.75}
+header{background:#14202e;color:#fff}
+.hwrap{max-width:1080px;margin:0 auto;padding:40px 32px;display:flex;gap:40px;align-items:center}
+.hwrap img{width:300px;border-radius:4px;box-shadow:0 6px 24px rgba(0,0,0,.45)}
+.series{font-size:14px;letter-spacing:.15em;color:#c9d3df}
+h1{font-family:"Noto Serif JP","Hiragino Mincho ProN",serif;font-size:44px;line-height:1.3;margin:6px 0 10px;font-weight:700}
+.sub{font-family:"Noto Serif JP",serif;font-size:19px;color:#e8edf3;margin:0 0 18px}
+.author{font-size:15px;color:#c9d3df;margin:0 0 20px}
+.lead{font-size:15px;color:#fff;max-width:560px}
+main{max-width:1080px;margin:0 auto;padding:12px 32px 60px}
+h2{font-size:24px;border-bottom:3px solid #14202e;padding:30px 0 6px;margin:0 0 16px}
+ol.steps li{margin:4px 0}
+code{background:#eef1f5;padding:1px 6px;border-radius:3px;font-size:.92em}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th{background:#14202e;color:#fff;text-align:left;padding:8px 10px;font-weight:500}
+td{border-bottom:1px solid #d9dee5;padding:7px 10px;vertical-align:top}
+tr:nth-child(even) td{background:#f6f8fa}
+td.sec{white-space:nowrap;font-weight:700}
+td.file a{text-decoration:none}
+td.file{white-space:nowrap;font-family:"BIZ UDGothic",monospace;font-size:13px;word-break:break-all}
+td.size{white-space:nowrap;text-align:right;color:#55606d}
+a{color:#1b5ea8}
+a.colab{display:inline-block;background:#f9ab00;color:#1d2733;text-decoration:none;font-weight:700;padding:3px 12px;border-radius:4px;white-space:nowrap}
+.note{background:#f3f5f8;border-left:5px solid #14202e;padding:12px 16px;margin:14px 0}
+a.zip{display:inline-block;background:#14202e;color:#fff;text-decoration:none;padding:8px 18px;border-radius:4px;font-weight:700}
+footer{background:#14202e;color:#c9d3df;font-size:13px;text-align:center;padding:18px}
+</style></head>
+<body>
+<header><div class="hwrap">
+<div>
+<div class="series">AIで動かすPython シリーズ</div>
+<h1>AIで動かすPython<br>社会経済問題の分析</h1>
+<p class="sub">Google Colab で、日本経済・女性・国際関係・国会のデータを読み解く</p>
+<p class="author">秋元健治 著／歴史データ研究社</p>
+<p class="lead">本書のサポートページです。各章の答え合わせ用のノートブックと、分析に使うデータを公開しています。ノートブックは Google Colab でそのまま開いて実行できます。</p>
+</div></div></header>
+<main>
+<h2 id="howto">使い方</h2>
+<ol class="steps">
+<li>下の「ノートブック」の一覧で、読んでいる章の「Colab で開く」をクリックすると、Google Colab でノートブックが開きます。</li>
+<li>書きかえて使うときは、メニューの「File」（ファイル）から「Save a copy in Drive」（ドライブにコピーを保存）を選び、自分の Google ドライブにコピーします。</li>
+<li>メニューの「Runtime」（ランタイム）から「Run all」（すべてのセルを実行）を選びます。データは、このページから自動で読み込まれます。</li>
+<li>「Warning: This notebook was not authored by Google」と表示されたら、「Run anyway」（このまま実行）を選びます。</li>
+</ol>
+<div class="note">本のコードでは、データの場所を <code>BASE</code> という名前で書いています。ノートブックの最初のセルで、<code>BASE</code> にこのリポジトリのデータの場所が入ります。</div>
+
+<h2 id="notebooks">ノートブック</h2>
+<table><thead><tr><th>章</th><th>内容</th><th>節</th><th>ファイル</th><th></th></tr></thead>
+<tbody>
+<tr><td class="sec">第1章</td><td>Colabで社会のデータを開く</td><td class="sec">1-1、1-2、1-3、1-4、1-5、1-6</td><td class="file">ch01_colab_data.ipynb</td><td class="btn"><a class="colab" href="https://colab.research.google.com/github/rekishi-data/ai-python-social-economy/blob/main/notebooks/ch01_colab_data.ipynb">Colab で開く</a></td></tr>
+<tr><td class="sec">第2章</td><td>都道府県のちがいを数字で見る</td><td class="sec">2-1、2-2、2-3、2-4</td><td class="file">ch02_prefectures.ipynb</td><td class="btn"><a class="colab" href="https://colab.research.google.com/github/rekishi-data/ai-python-social-economy/blob/main/notebooks/ch02_prefectures.ipynb">Colab で開く</a></td></tr>
+<tr><td class="sec">第3章</td><td>38か国と比べる</td><td class="sec">3-1、3-2、3-3、3-4</td><td class="file">ch03_oecd.ipynb</td><td class="btn"><a class="colab" href="https://colab.research.google.com/github/rekishi-data/ai-python-social-economy/blob/main/notebooks/ch03_oecd.ipynb">Colab で開く</a></td></tr>
+<tr><td class="sec">第4章</td><td>時系列を読む</td><td class="sec">4-1、4-2、4-3、4-4</td><td class="file">ch04_timeseries.ipynb</td><td class="btn"><a class="colab" href="https://colab.research.google.com/github/rekishi-data/ai-python-social-economy/blob/main/notebooks/ch04_timeseries.ipynb">Colab で開く</a></td></tr>
+<tr><td class="sec">第5章</td><td>データを整える</td><td class="sec">5-1、5-2、5-3、5-4</td><td class="file">ch05_tidy_data.ipynb</td><td class="btn"><a class="colab" href="https://colab.research.google.com/github/rekishi-data/ai-python-social-economy/blob/main/notebooks/ch05_tidy_data.ipynb">Colab で開く</a></td></tr>
+<tr><td class="sec">第6章</td><td>2つの関係を見る</td><td class="sec">6-1、6-2、6-3、6-4</td><td class="file">ch06_relation.ipynb</td><td class="btn"><a class="colab" href="https://colab.research.google.com/github/rekishi-data/ai-python-social-economy/blob/main/notebooks/ch06_relation.ipynb">Colab で開く</a></td></tr>
+<tr><td class="sec">第7章</td><td>回帰で説明する</td><td class="sec">7-1、7-2、7-3、7-4</td><td class="file">ch07_regression.ipynb</td><td class="btn"><a class="colab" href="https://colab.research.google.com/github/rekishi-data/ai-python-social-economy/blob/main/notebooks/ch07_regression.ipynb">Colab で開く</a></td></tr>
+<tr><td class="sec">第8章</td><td>選挙と国会をデータで見る</td><td class="sec">8-1、8-2、8-3、8-4</td><td class="file">ch08_elections_diet.ipynb</td><td class="btn"><a class="colab" href="https://colab.research.google.com/github/rekishi-data/ai-python-social-economy/blob/main/notebooks/ch08_elections_diet.ipynb">Colab で開く</a></td></tr>
+<tr><td class="sec">第9章</td><td>地図で見る</td><td class="sec">9-1、9-2、9-3、9-4</td><td class="file">ch09_maps.ipynb</td><td class="btn"><a class="colab" href="https://colab.research.google.com/github/rekishi-data/ai-python-social-economy/blob/main/notebooks/ch09_maps.ipynb">Colab で開く</a></td></tr>
+<tr><td class="sec">第10章</td><td>グループに分ける</td><td class="sec">10-1、10-2、10-3、10-4</td><td class="file">ch10_clustering.ipynb</td><td class="btn"><a class="colab" href="https://colab.research.google.com/github/rekishi-data/ai-python-social-economy/blob/main/notebooks/ch10_clustering.ipynb">Colab で開く</a></td></tr>
+<tr><td class="sec">第11章</td><td>ことばを数える</td><td class="sec">11-1、11-2、11-3、11-4</td><td class="file">ch11_text.ipynb</td><td class="btn"><a class="colab" href="https://colab.research.google.com/github/rekishi-data/ai-python-social-economy/blob/main/notebooks/ch11_text.ipynb">Colab で開く</a></td></tr>
+<tr><td class="sec">第12章</td><td>できごとの前後を比べる</td><td class="sec">12-1、12-2、12-3、12-4</td><td class="file">ch12_events.ipynb</td><td class="btn"><a class="colab" href="https://colab.research.google.com/github/rekishi-data/ai-python-social-economy/blob/main/notebooks/ch12_events.ipynb">Colab で開く</a></td></tr>
+<tr><td class="sec">第13章</td><td>総合演習①　空き家の多い県を調べる</td><td class="sec">13-1、13-2、13-3、13-4、13-5</td><td class="file">ch13_capstone_vacancy.ipynb</td><td class="btn"><a class="colab" href="https://colab.research.google.com/github/rekishi-data/ai-python-social-economy/blob/main/notebooks/ch13_capstone_vacancy.ipynb">Colab で開く</a></td></tr>
+<tr><td class="sec">第14章</td><td>総合演習②　投票率の高い県と低い県</td><td class="sec">14-1、14-2、14-3、14-4、14-5</td><td class="file">ch14_capstone_turnout.ipynb</td><td class="btn"><a class="colab" href="https://colab.research.google.com/github/rekishi-data/ai-python-social-economy/blob/main/notebooks/ch14_capstone_turnout.ipynb">Colab で開く</a></td></tr>
+</tbody></table>
+
+<h2 id="data">データ</h2>
+<p>ファイル名をクリックすると、1つずつダウンロードできます。文字コードはすべて UTF-8 です。データの出典と利用の条件は <a href="https://github.com/rekishi-data/ai-python-social-economy/blob/main/DATA_LICENSE.md">DATA_LICENSE.md</a> にまとめています。</p>
+<p><a class="zip" href="https://github.com/rekishi-data/ai-python-social-economy/archive/refs/heads/main.zip">データとノートブックをまとめてダウンロード（ZIP）</a></p>
+<table><thead><tr><th>分野</th><th>ファイル</th><th>中身</th><th>節</th><th>大きさ</th></tr></thead>
+<tbody>
+<tr><td class="sec">日本経済</td><td class="file"><a href="https://github.com/rekishi-data/ai-python-social-economy/raw/main/data/economy/aging_2023_2050.csv">aging_2023_2050.csv</a></td><td>47都道府県の高齢化率、2023年と2050年の推計、単位は%</td><td class="sec">2-3、9-2</td><td class="size">2 KB</td></tr>
+<tr><td class="sec">日本経済</td><td class="file"><a href="https://github.com/rekishi-data/ai-python-social-economy/raw/main/data/economy/china_guests_2019_2025.csv">china_guests_2019_2025.csv</a></td><td>47都道府県の、中国からの延べ宿泊者数（人泊）と、外国人の延べ宿泊者数に占める中国の割合（%）、2019年と2025年。観光庁「宿泊旅行統計調査」をもとに著者が集計</td><td class="sec">12-3</td><td class="size">2 KB</td></tr>
+<tr><td class="sec">日本経済</td><td class="file"><a href="https://github.com/rekishi-data/ai-python-social-economy/raw/main/data/economy/foreign_guests_2025.csv">foreign_guests_2025.csv</a></td><td>47都道府県の、外国人の延べ宿泊者数（人泊）、2025年。観光庁「宿泊旅行統計調査」をもとに著者が集計。人口は、総務省統計局「令和2年国勢調査」</td><td class="sec">12-4</td><td class="size">1 KB</td></tr>
+<tr><td class="sec">日本経済</td><td class="file"><a href="https://github.com/rekishi-data/ai-python-social-economy/raw/main/data/economy/foreign_workers_2025.csv">foreign_workers_2025.csv</a></td><td>47都道府県の外国人労働者の数と、就業者に占める割合、2025年</td><td class="sec">2-4</td><td class="size">2 KB</td></tr>
+<tr><td class="sec">日本経済</td><td class="file"><a href="https://github.com/rekishi-data/ai-python-social-economy/raw/main/data/economy/income_per_capita_2021.csv">income_per_capita_2021.csv</a></td><td>47都道府県の1人当たり県民所得、2021年度、単位は千円</td><td class="sec">1-1、1-2、1-4、1-6、2-1、2-2、6-1、7-1、12-4</td><td class="size">1 KB</td></tr>
+<tr><td class="sec">日本経済</td><td class="file"><a href="https://github.com/rekishi-data/ai-python-social-economy/raw/main/data/economy/industry_2020.csv">industry_2020.csv</a></td><td>産業別の就業者の割合、2020年</td><td class="sec">6-2、7-3</td><td class="size">4 KB</td></tr>
+<tr><td class="sec">日本経済</td><td class="file"><a href="https://github.com/rekishi-data/ai-python-social-economy/raw/main/data/economy/pop_change_2015_2020.csv">pop_change_2015_2020.csv</a></td><td>都道府県の人口増減率、2015〜2020年。総務省統計局「国勢調査」</td><td class="sec">7-1</td><td class="size">1 KB</td></tr>
+<tr><td class="sec">日本経済</td><td class="file"><a href="https://github.com/rekishi-data/ai-python-social-economy/raw/main/data/economy/unemployment_2020.csv">unemployment_2020.csv</a></td><td>47都道府県の完全失業率、2020年、単位は%</td><td class="sec">1-6、2-2、2-3、6-1</td><td class="size">1 KB</td></tr>
+<tr><td class="sec">日本経済</td><td class="file"><a href="https://github.com/rekishi-data/ai-python-social-economy/raw/main/data/economy/vacancy_2023.csv">vacancy_2023.csv</a></td><td>47都道府県の空き家率、2023年、単位は%</td><td class="sec">2-4</td><td class="size">1 KB</td></tr>
+<tr><td class="sec">女性の社会環境</td><td class="file"><a href="https://github.com/rekishi-data/ai-python-social-economy/raw/main/data/gender/gender_5_indicators.csv">gender_5_indicators.csv</a></td><td>OECD 38か国の5つの指標。gender/wb_gender_long.csv と gender/oecd_gender_long.csv から、2020〜2024年の中で、国ごとにいちばん新しい年の値を取り出したもの</td><td class="sec">10-1</td><td class="size">2 KB</td></tr>
+<tr><td class="sec">女性の社会環境</td><td class="file"><a href="https://github.com/rekishi-data/ai-python-social-economy/raw/main/data/gender/oecd_countries.csv">oecd_countries.csv</a></td><td>OECD 加盟38か国の国コードと名前</td><td class="sec">5-3</td><td class="size">1 KB</td></tr>
+<tr><td class="sec">女性の社会環境</td><td class="file"><a href="https://github.com/rekishi-data/ai-python-social-economy/raw/main/data/gender/oecd_gender_long.csv">oecd_gender_long.csv</a></td><td>OECD のデータベースの5つの指標、2000〜2025年</td><td class="sec">3-1、3-3、5-3、9-4、10-1</td><td class="size">325 KB</td></tr>
+<tr><td class="sec">女性の社会環境</td><td class="file"><a href="https://github.com/rekishi-data/ai-python-social-economy/raw/main/data/gender/wb_gender_long.csv">wb_gender_long.csv</a></td><td>OECD 38か国の、働き方、家族・健康、政治・リーダー、教育、経済の15の指標、2000〜2024年</td><td class="sec">1-3、3-1、3-2、3-3、3-4、5-2、5-4、6-3、10-1</td><td class="size">1.5 MB</td></tr>
+<tr><td class="sec">日中関係</td><td class="file"><a href="https://github.com/rekishi-data/ai-python-social-economy/raw/main/data/japan_china/gdelt_japan_china_daily.csv">gdelt_japan_china_daily.csv</a></td><td>2017年1月1日〜2026年11月25日の、日ごとの日本と中国に関する記事の数、GDELT が集めた全記事の数、記事のトーン。GDELT Project のデータをもとに著者が作成</td><td class="sec">12-2</td><td class="size">103 KB</td></tr>
+<tr><td class="sec">日中関係</td><td class="file"><a href="https://github.com/rekishi-data/ai-python-social-economy/raw/main/data/japan_china/mfa_press_terms_monthly.csv">mfa_press_terms_monthly.csv</a></td><td>2024年1月〜2026年10月の、月ごとの会見の数、日本に触れた会見の数と、8つのことばの回数。列の名前は日本の漢字にした。中華人民共和国外交部「外交部発言人例行記者会」の記録をもとに著者が集計</td><td class="sec">11-4</td><td class="size">1 KB</td></tr>
+<tr><td class="sec">日中関係</td><td class="file"><a href="https://github.com/rekishi-data/ai-python-social-economy/raw/main/data/japan_china/scallop_exports_2006_2026.csv">scallop_exports_2006_2026.csv</a></td><td>ホタテの輸出額、2006〜2026年。全世界と中国、単位は億円。財務省「貿易統計」をもとに著者が集計。2026年は年の途中まで</td><td class="sec">12-1</td><td class="size">1 KB</td></tr>
+<tr><td class="sec">日中関係</td><td class="file"><a href="https://github.com/rekishi-data/ai-python-social-economy/raw/main/data/japan_china/scramble_1958_2025.csv">scramble_1958_2025.csv</a></td><td>緊急発進の回数、1958〜2025年度。統合幕僚監部の発表をまとめたもの</td><td class="sec">4-1</td><td class="size">1 KB</td></tr>
+<tr><td class="sec">日中関係</td><td class="file"><a href="https://github.com/rekishi-data/ai-python-social-economy/raw/main/data/japan_china/senkaku_monthly_2012_2026.csv">senkaku_monthly_2012_2026.csv</a></td><td>尖閣諸島の周辺の接続水域と領海で確認された中国海警局の船、2012年9月〜2026年11月の月別。海上保安庁の月別の発表をもとに集計</td><td class="sec">4-2、6-4</td><td class="size">3 KB</td></tr>
+<tr><td class="sec">日中関係</td><td class="file"><a href="https://github.com/rekishi-data/ai-python-social-economy/raw/main/data/japan_china/trade_china_items_2016_2026.csv.gz">trade_china_items_2016_2026.csv.gz</a></td><td>日本と中国の貿易の金額と数量、品目別・月別、2016〜2026年。財務省「貿易統計」の概況品別国別表。金額の単位は千円。香港と台湾はふくまない。2026年は10月まで（10月の輸入は速報の値）</td><td class="sec">5-1</td><td class="size">1.4 MB</td></tr>
+<tr><td class="sec">日中関係</td><td class="file"><a href="https://github.com/rekishi-data/ai-python-social-economy/raw/main/data/japan_china/trade_china_jan_oct_2016_2026.csv">trade_china_jan_oct_2016_2026.csv</a></td><td>日本の中国からの輸入と、中国への輸出、各年1〜10月の合計、2016〜2026年。単位は兆円。財務省「貿易統計」をもとに計算。香港と台湾はふくまない。2026年10月の輸入は速報の値</td><td class="sec">4-3、6-4</td><td class="size">1 KB</td></tr>
+<tr><td class="sec">日中関係</td><td class="file"><a href="https://github.com/rekishi-data/ai-python-social-economy/raw/main/data/japan_china/trade_china_yen_usd_jan_oct_2016_2026.csv">trade_china_yen_usd_jan_oct_2016_2026.csv</a></td><td>4-3節の輸入と輸出の金額を、円建てとドル建ての両方で表したもの。各年1〜10月の合計</td><td class="sec">4-4</td><td class="size">1 KB</td></tr>
+<tr><td class="sec">日中関係</td><td class="file"><a href="https://github.com/rekishi-data/ai-python-social-economy/raw/main/data/japan_china/usdjpy_monthly_2015_2026.csv">usdjpy_monthly_2015_2026.csv</a></td><td>円ドルレートの月平均。欧州中央銀行の参照レートを Frankfurter で取得</td><td class="sec">4-4</td><td class="size">3 KB</td></tr>
+<tr><td class="sec">日中関係</td><td class="file"><a href="https://github.com/rekishi-data/ai-python-social-economy/raw/main/data/japan_china/zairyu_china_2012_2026.csv">zairyu_china_2012_2026.csv</a></td><td>在留外国人の総数と、中国籍の人数・割合・前期からの増減、2012〜2026年。出入国在留管理庁「在留外国人統計」と同庁の報道発表資料をもとに著者が作成</td><td class="sec">1-3</td><td class="size">1 KB</td></tr>
+<tr><td class="sec">国会と選挙</td><td class="file"><a href="https://github.com/rekishi-data/ai-python-social-economy/raw/main/data/diet/budget2025_speeches.csv">budget2025_speeches.csv</a></td><td>2025年2月17日〜3月31日の、衆議院と参議院の予算委員会と本会議での発言のうち、「修正」を含む73件。列は 日付、院、会議、発言者、会派、発言（本文）。国立国会図書館「国会会議録検索システム」から著者が抜き出したもの</td><td class="sec">11-2</td><td class="size">295 KB</td></tr>
+<tr><td class="sec">国会と選挙</td><td class="file"><a href="https://github.com/rekishi-data/ai-python-social-economy/raw/main/data/diet/counts_by_year.csv">counts_by_year.csv</a></td><td>2009〜2026年の、年ごとの会議の数（meetings）と発言の数（speeches）。国立国会図書館「国会会議録検索システム」をもとに著者が集計。2026年は年の途中まで</td><td class="sec">1-4、11-1</td><td class="size">1 KB</td></tr>
+<tr><td class="sec">国会と選挙</td><td class="file"><a href="https://github.com/rekishi-data/ai-python-social-economy/raw/main/data/diet/effective_number_of_parties.csv">effective_number_of_parties.csv</a></td><td>選挙ごとの有効政党数。比例代表の得票率から計算</td><td class="sec">8-2</td><td class="size">1 KB</td></tr>
+<tr><td class="sec">国会と選挙</td><td class="file"><a href="https://github.com/rekishi-data/ai-python-social-economy/raw/main/data/diet/gallagher_index_shugiin.csv">gallagher_index_shugiin.csv</a></td><td>衆議院選挙のギャラガー指数</td><td class="sec">8-2</td><td class="size">1 KB</td></tr>
+<tr><td class="sec">国会と選挙</td><td class="file"><a href="https://github.com/rekishi-data/ai-python-social-economy/raw/main/data/diet/kw_money_by_session.csv">kw_money_by_session.csv</a></td><td>第171回〜第221回国会の、会期ごとの、すべての発言の文字数と、「裏金」「政治資金」「パーティー券」「政治とカネ」「政治と金」の回数。国立国会図書館「国会会議録検索システム」をもとに著者が集計</td><td class="sec">11-3</td><td class="size">2 KB</td></tr>
+<tr><td class="sec">国会と選挙</td><td class="file"><a href="https://github.com/rekishi-data/ai-python-social-economy/raw/main/data/diet/member_topic_shares.csv">member_topic_shares.csv</a></td><td>国会議員1,251人の、国会での発言の10の分野ごとの割合。10の分野の割合を足すと1になる。ほかに、性別、院、会派の列がある。国立国会図書館「国会会議録検索システム」をもとに著者が集計</td><td class="sec">10-4</td><td class="size">323 KB</td></tr>
+<tr><td class="sec">国会と選挙</td><td class="file"><a href="https://github.com/rekishi-data/ai-python-social-economy/raw/main/data/diet/member_year_activity.csv">member_year_activity.csv</a></td><td>国会議員ごと、年ごとの、質問の件数と文字数、委員会の数、本会議の件数など、2009〜2026年。国立国会図書館「国会会議録検索システム」をもとに著者が集計。2026年は9月まで</td><td class="sec">8-4</td><td class="size">1.5 MB</td></tr>
+<tr><td class="sec">国会と選挙</td><td class="file"><a href="https://github.com/rekishi-data/ai-python-social-economy/raw/main/data/diet/shugiin_2024_2026_by_pref.csv">shugiin_2024_2026_by_pref.csv</a></td><td>2024年と2026年の衆議院選挙の、都道府県ごとの比例代表の得票率など。総務省「衆議院議員総選挙・最高裁判所裁判官国民審査結果」の速報結果をもとに集計。人口集中地区人口比率は総務省統計局「国勢調査」</td><td class="sec">7-4</td><td class="size">3 KB</td></tr>
+<tr><td class="sec">国会と選挙</td><td class="file"><a href="https://github.com/rekishi-data/ai-python-social-economy/raw/main/data/diet/turnout_by_pref.csv">turnout_by_pref.csv</a></td><td>都道府県別の投票率、比例代表。衆議院選挙は2009〜2026年の7回、参議院選挙は2013〜2025年の5回。総務省「衆議院議員総選挙・最高裁判所裁判官国民審査結果」「参議院議員通常選挙結果」の速報結果</td><td class="sec">8-1</td><td class="size">24 KB</td></tr>
+<tr><td class="sec">国会と選挙</td><td class="file"><a href="https://github.com/rekishi-data/ai-python-social-economy/raw/main/data/diet/voter_age_composition_shugiin.csv">voter_age_composition_shugiin.csv</a></td><td>衆議院選挙の、有権者と投票者に占める年代ごとの割合。総務省「国政選挙の年代別投票率の推移について」をもとに計算</td><td class="sec">8-3</td><td class="size">2 KB</td></tr>
+<tr><td class="sec">国会と選挙</td><td class="file"><a href="https://github.com/rekishi-data/ai-python-social-economy/raw/main/data/diet/women_question_share_by_year.csv">women_question_share_by_year.csv</a></td><td>国会で質問した議員と、質問の文字数に占める女性の割合、2009〜2026年</td><td class="sec">8-4</td><td class="size">1 KB</td></tr>
+<tr><td class="sec">地図</td><td class="file"><a href="https://github.com/rekishi-data/ai-python-social-economy/raw/main/data/map/prefectures_2026.geojson">prefectures_2026.geojson</a></td><td>47都道府県の境界。国土交通省「国土数値情報（行政区域データ）」の2026年版を、図に使いやすいように簡単にしたもの</td><td class="sec">9-1、12-4</td><td class="size">425 KB</td></tr>
+<tr><td class="sec">地図</td><td class="file"><a href="https://github.com/rekishi-data/ai-python-social-economy/raw/main/data/map/world_countries.gpkg">world_countries.gpkg</a></td><td>世界の国の境界。Natural Earth のデータを、図に使いやすいように簡単にしたもの。oecd の列は OECD 加盟国かどうか</td><td class="sec">9-4</td><td class="size">1.2 MB</td></tr>
+</tbody></table>
+
+<h2 id="news">正誤表・お知らせ</h2>
+<ul>
+<li><a href="errata.html">正誤表</a></li>
+<li><a href="updates.html">分析環境の変更のお知らせ</a>（Google Colab、ライブラリ、データの提供元の変更など）</li>
+</ul>
+
+<h2 id="env">動作確認環境</h2>
+<p>本書の準備で、ノートブックの動作を確かめたときのライブラリのバージョンです（2026年12月）。</p>
+<table style="width:auto"><thead><tr><th>ライブラリ</th><th>バージョン</th></tr></thead><tbody><tr><td>Python</td><td>3.13</td></tr><tr><td>pandas</td><td>2.3</td></tr><tr><td>numpy</td><td>2.5</td></tr><tr><td>matplotlib</td><td>3.11</td></tr><tr><td>scikit-learn</td><td>1.10</td></tr><tr><td>geopandas</td><td>1.2</td></tr></tbody></table>
+
+<h2 id="series">シリーズの本</h2>
+<ul>
+<li><a href="https://rekishi-data.github.io/ai-python-data-analysis/">『AIで動かす Pythonデータ分析 ― Google Colabで東京のオープンデータを読み解く』のサポートページ</a></li>
+<li><a href="https://rekishi-data.github.io/ai-python-regional-gis/">『AIで動かすPython ― 地域データ分析とGIS』のサポートページ</a></li>
+</ul>
+<p>リポジトリ：<a href="https://github.com/rekishi-data/ai-python-social-economy">https://github.com/rekishi-data/ai-python-social-economy</a></p>
+</main>
+<footer>© 2027 秋元健治／歴史データ研究社　ノートブックのコードは MIT ライセンス。データの利用条件は DATA_LICENSE.md を見てください。</footer>
+</body></html>
